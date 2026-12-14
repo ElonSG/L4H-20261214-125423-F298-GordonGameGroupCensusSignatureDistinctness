@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "十六阶存在十四种记录，单靠群阶不能区分这些行。",
+      "clause": "source-claim",
+      "conclusion": "签名一致推出记录索引相同，给出表内区分性。",
+      "definitions": "六项包括交换性、指数、元素阶计数、中心阶、导群阶与交换化阶计数。",
+      "dependencies": "中心由交换条件计算，交换化的计数使用陪集代表。",
+      "hypotheses": "先要求阶数相同，再要求六项不变量同时一致。",
+      "nonvacuity": "五十七个有限乘法表提供实际的同阶比较对象。",
+      "quantifiers": "同阶的任意两条固定普查记录均参与签名比较。",
+      "scope_and_credit": "第四页仅论这张表中的区分能力，不推广到所有有限群。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4609f05f3e05cdc973ac7f7a9e3e98eabb3cac7304f87faa8a3ada766bfac8da",
+  "repository": "lean4human/L4H-20261214-125423-F298-GordonGameGroupCensusSignatureDistinctness",
+  "reviewer_operation": "site-review-mmyP_L1RPElTS--Zb8tKzDGRBLDJ9h82Wr25W1nv_Rg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "同阶的任意两条固定普查记录均参与签名比较。六项包括交换性、指数、元素阶计数、中心阶、导群阶与交换化阶计数。先要求阶数相同，再要求六项不变量同时一致。签名一致推出记录索引相同，给出表内区分性。十六阶存在十四种记录，单靠群阶不能区分这些行。五十七个有限乘法表提供实际的同阶比较对象。中心由交换条件计算，交换化的计数使用陪集代表。第四页仅论这张表中的区分能力，不推广到所有有限群。",
+  "source_digest": "b5015e7803ba049a87b7b958d74023eda765b9fea92a5a30aa1348eee9261927",
+  "target_id": "proposition"
+}

@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "576fffd67f9649876a360e3265fd5eeb5360621cef505efb4b788ce5a0fe1c2b",
-      "source": {
-        "revision": "2368ec29cfe699973fb6839fa1e8ec8abe2dd2d4",
-        "path": "README.md",
-        "sha256": "b5015e7803ba049a87b7b958d74023eda765b9fea92a5a30aa1348eee9261927",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 4, Section 3.3, signatures within each order",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "Among the $57$ group isomorphism representatives in Table 1, the six-component signature distinguishes every pair of the same order. It records commutativity, exponent, the multiset of element orders, the orders of the center and commutator subgroup, and the multiset of element orders in the abelianization.",
@@ -35,7 +23,43 @@
           "title": "Gordon 游戏普查中区分群的签名",
           "value": "这条结论说明哪些有限不变量足以区分表中的群代表。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "Among the $57$ group isomorphism representatives in Table 1, the six-component signature distinguishes every pair of the same order. It records commutativity, exponent, the multiset of element orders, the orders of the center and commutator subgroup, and the multiset of element orders in the abelianization.",
+          "correspondence": "This result justifies identifying the table's group representatives through finite invariants.",
+          "definitions": "Six invariant functions on the same indexed table representatives as the census.",
+          "hypotheses": "Use the finite group with the stated order or multiplication. In the Gordon game White starts at the identity. Both the new position and the step must be unused. A player who cannot move loses.",
+          "reviewer": "site-review-mmyP_L1RPElTS--Zb8tKzDGRBLDJ9h82Wr25W1nv_Rg",
+          "scope": "Page 4, Section 3.3, signatures within each order",
+          "source_statement": "signature"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "2dba02086edec75f8a210b62b9b44f2439a7622a9fdbc0d8427e387be694b727",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4609f05f3e05cdc973ac7f7a9e3e98eabb3cac7304f87faa8a3ada766bfac8da"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-2368ec29cfe699973fb6839fa1e8ec8abe2dd2d4",
+        "reviewer": "site-review-mmyP_L1RPElTS--Zb8tKzDGRBLDJ9h82Wr25W1nv_Rg",
+        "source_sha256": "b5015e7803ba049a87b7b958d74023eda765b9fea92a5a30aa1348eee9261927",
+        "target_digest": "576fffd67f9649876a360e3265fd5eeb5360621cef505efb4b788ce5a0fe1c2b"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 4, Section 3.3, signatures within each order",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "2368ec29cfe699973fb6839fa1e8ec8abe2dd2d4",
+        "sha256": "b5015e7803ba049a87b7b958d74023eda765b9fea92a5a30aa1348eee9261927"
+      },
+      "state": "ready",
+      "target_digest": "576fffd67f9649876a360e3265fd5eeb5360621cef505efb4b788ce5a0fe1c2b"
     }
   }
 }

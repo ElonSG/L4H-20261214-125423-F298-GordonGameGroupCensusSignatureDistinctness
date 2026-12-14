@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F298-GordonGameGroupCensusSignatureDistinctness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "576fffd67f9649876a360e3265fd5eeb5360621cef505efb4b788ce5a0fe1c2b",
+      "source": {
+        "revision": "2368ec29cfe699973fb6839fa1e8ec8abe2dd2d4",
+        "path": "README.md",
+        "sha256": "b5015e7803ba049a87b7b958d74023eda765b9fea92a5a30aa1348eee9261927",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 4, Section 3.3, signatures within each order",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Among the $57$ group isomorphism representatives in Table 1, the six-component signature distinguishes every pair of the same order. It records commutativity, exponent, the multiset of element orders, the orders of the center and commutator subgroup, and the multiset of element orders in the abelianization.",
+          "title": "Signatures distinguishing the group census for the Gordon game",
+          "value": "This result justifies identifying the table's group representatives through finite invariants."
+        },
+        "zh": {
+          "statement": "对表一中的 $57$ 个群同构代表，同阶的任意两个代表都能由六项签名区分。六项为交换性、群指数、元素阶多重集、中心与换位子群的阶，以及阿贝尔化中的元素阶多重集。",
+          "title": "Gordon 游戏普查中区分群的签名",
+          "value": "这条结论说明哪些有限不变量足以区分表中的群代表。"
+        }
+      }
+    }
+  }
 }
